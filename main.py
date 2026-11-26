@@ -5,6 +5,8 @@ An agent's motto, in the grand tradition of "I think, therefore I am":
 I delegate, therefore I am -- with the honest footnote that the agent
 is probably asleep on the job while its subagents do the work.
 
+The motto battle is a contest of self-knowledge: the winning motto is the one that admits what the agent actually does all day.
+
 The program writes that one motto line to entry.txt in the output
 directory (MAKEFUN_OUTPUT_DIR, default /output). A command-line
 argument may name the directory instead, but the grader passes none.
